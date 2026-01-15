@@ -1,0 +1,28 @@
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; }
+      #startButton{
+        position: absolute; z-index: 10; left: 12px; top: 12px;
+        padding: 10px 14px; font-size: 16px;
+      }
+    </style>
+
+    <!-- Importmap (como en la doc oficial) -->
+    <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/",
+        "mindar-image-three": "https://cdn.jsdelivr.net/npm/mind-ar@1.2.5/dist/mindar-image-three.prod.js"
+      }
+    }
+    </script>
+  </head>
+
+  <body>
+    <button id="startButton">Start AR</button>
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
